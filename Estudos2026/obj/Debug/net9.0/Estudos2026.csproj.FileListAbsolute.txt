@@ -1,0 +1,14 @@
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\bin\Debug\net9.0\Estudos2026.exe
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\bin\Debug\net9.0\Estudos2026.deps.json
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\bin\Debug\net9.0\Estudos2026.runtimeconfig.json
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\bin\Debug\net9.0\Estudos2026.dll
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\bin\Debug\net9.0\Estudos2026.pdb
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\obj\Debug\net9.0\Estudos2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\obj\Debug\net9.0\Estudos2026.AssemblyInfoInputs.cache
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\obj\Debug\net9.0\Estudos2026.AssemblyInfo.cs
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\obj\Debug\net9.0\Estudos2026.csproj.CoreCompileInputs.cache
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\obj\Debug\net9.0\Estudos2026.dll
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\obj\Debug\net9.0\refint\Estudos2026.dll
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\obj\Debug\net9.0\Estudos2026.pdb
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\obj\Debug\net9.0\Estudos2026.genruntimeconfig.cache
+C:\Users\Phtsa\OneDrive\Desktop\Etudos\Udemy\C#Aulas\UC-12\exemplo2\Estudos26\Estudos2026\obj\Debug\net9.0\ref\Estudos2026.dll
